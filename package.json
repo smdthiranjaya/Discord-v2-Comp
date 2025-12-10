@@ -1,0 +1,39 @@
+{
+  "name": "discord-components-v2-boilerplate",
+  "version": "1.0.0",
+  "description": "A comprehensive boilerplate Discord bot showcasing all Discord Components V2 features including containers, sections, galleries, and interactive elements",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "components-v2",
+    "boilerplate",
+    "template",
+    "interactive-components",
+    "slash-commands",
+    "discord-components",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/discord-components-v2-boilerplate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/discord-components-v2-boilerplate/issues"
+  },
+  "homepage": "https://github.com/yourusername/discord-components-v2-boilerplate#readme",
+  "engines": {
+    "node": ">=16.9.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
